@@ -1,53 +1,80 @@
+
 # 👋 Hi, I'm Nitishkumar Khavekar
 
-📍 Sangli, Maharashtra, India
-📧 [khavekarnitishkumar@gmail.com](mailto:khavekarnitishkumar@gmail.com)
+📍 Sangli, Maharashtra, India  
+📧 [khavekarnitishkumar@gmail.com](mailto:khavekarnitishkumar@gmail.com)  
 🔗 [LinkedIn](http://www.linkedin.com/in/nitishkumar-khavekar) | [GitHub](https://github.com/Nitishkumarkhavekar)
 
 ---
 
 ## 🚀 Professional Summary
 
-Data Analyst with hands-on experience in building **interactive dashboards, fraud detection models, and data-driven analytics solutions**.
+AI/ML Engineer with hands-on experience in developing **Machine Learning models, Generative AI applications, NLP solutions, and RAG-based systems**.
 
-Skilled in transforming **100,000+ row datasets into actionable insights** using SQL, Python, and Power BI. Strong foundation in **statistical analysis, machine learning, and KPI optimization** to improve business performance and operational efficiency.
+Skilled in building end-to-end ML pipelines, performing statistical analysis, feature engineering, and deploying AI solutions using Python, SQL, Scikit-learn, PyTorch, LangChain, and FastAPI. Experienced in transforming complex datasets into actionable insights and developing scalable, production-ready AI applications.
 
 ---
 
-## 💼 Internship Experience
+## 💼 Professional Experience
 
-### 🧑‍💻Intern
+### 🧑‍💻 AI/ML Engineer
 
-**KAMJRITZTEX IT SOLUTIONS** | Jun 2025 – Dec 2025
+**Yalmar Infotech Pvt. Ltd., Pune** | January 2025 – Present
 
-* Built and deployed backend features for production system (*TextSmartly*) supporting critical business operations
-* Improved processing performance by **30%** through workflow data analysis
-* Conducted root cause analysis on **15+ high-priority incidents**, reducing downtime
-* Developed SQL-based KPI monitoring reports, reducing manual reporting effort by **25%**
+- **Machine Learning & Predictive Modeling:** Designed, trained, and evaluated supervised ML models (XGBoost, Random Forest, SVM) using cross-validation and hyperparameter tuning, optimizing metrics including ROC-AUC, Precision, Recall, F1-score, and RMSE to support data-driven business decisions.
+
+- **Feature Engineering & Statistical Analysis:** Performed exploratory data analysis (EDA), hypothesis testing, A/B testing, and end-to-end feature engineering (encoding, scaling, and feature selection) using Python (Pandas, NumPy, SciPy) to improve model generalization and stability.
+
+- **Generative AI & NLP Solutions:** Developed LLM-powered RAG pipelines and NLP workflows leveraging Transformers, prompt engineering, and vector databases (FAISS, ChromaDB) to automate semantic search and document intelligence tasks.
+
+- **MLOps & Production Deployment:** Containerized and deployed ML models and REST APIs using FastAPI, Docker, and CI/CD pipelines; tracked experiments with MLflow and implemented model monitoring workflows to maintain production performance and reliability.
 
 ---
 
 ## 📊 Projects
 
+### 🏛️ Sale Deed AI – Offline Multilingual Legal Document Processing System
+
+**Tech:** Python | Gemma 3 | Surya OCR | PostgreSQL | NLLB | PySide6
+
+- Developed an offline AI-powered legal document processing system to extract 16 legal and financial fields from Kannada and English sale deeds.
+- Integrated Surya OCR and Gemma 3 (4B) for document understanding, multilingual text extraction, and structured information processing.
+- Designed a PostgreSQL database with a 42-column schema for storing extracted legal and financial information.
+- Implemented a multi-layer validation engine and Indic transliteration across 12 scripts, improving phonetic name and initial accuracy to 90%.
+- Optimized local AI inference using dynamic VRAM management and KV-cache precision scaling for consumer GPUs with 4GB VRAM.
+
+---
+
+### 🤖 RAG-Based AI Chatbot – Semantic Search & Document QA
+
+**Tech:** Python | LangChain | Gemini API | FAISS | Streamlit
+
+- Developed a document-based chatbot using Retrieval-Augmented Generation (RAG).
+- Implemented document loading, chunking, embeddings, and semantic search using FAISS.
+- Integrated LLMs to generate context-aware responses from uploaded documents.
+- Built an interactive Streamlit interface with document question answering and conversational capabilities.
+
+---
+
 ### 🏥 Hospital Appointment No-Show Prediction
 
-**Tech:** Python | SQL | Power BI
+**Tech:** Python | SQL | Power BI | Scikit-learn
 
-* Processed **110,000+ patient records** to predict appointment no-shows
-* Performed feature engineering (wait time, age groups, risk segments)
-* Identified high-risk groups (e.g., long waiting time patients)
-* Built **interactive Power BI dashboards** for healthcare decision-making
+- Processed 110,000+ patient records to analyze and predict appointment no-shows.
+- Performed feature engineering using waiting time, age groups, and patient risk segments.
+- Identified high-risk patient groups through statistical analysis and exploratory data analysis.
+- Developed interactive Power BI dashboards for healthcare decision-making.
 
 ---
 
 ### 💳 Banking Fraud Detection Analytics
 
-**Tech:** Python | SQL | Power BI
+**Tech:** Python | SQL | Power BI | Machine Learning
 
-* Analyzed **10,000+ transactions** to detect fraud patterns
-* Built rule-based fraud detection system with **45% accuracy**
-* Reduced false positives by **18%**
-* Developed dashboards tracking Fraud Rate & Risk Score
+- Analyzed 10,000+ banking transactions to identify fraudulent transaction patterns.
+- Developed a fraud detection model and evaluated its performance using classification metrics.
+- Reduced false positives by 18% through improved risk analysis.
+- Developed dashboards tracking Fraud Rate, False Positive Rate, and Transaction Risk Score.
 
 ---
 
@@ -55,68 +82,76 @@ Skilled in transforming **100,000+ row datasets into actionable insights** using
 
 **Tech:** SQL | Python | Power BI
 
-* Analyzed user behavior, genres, and content trends
-* Identified high-performing content using engagement metrics
-* Built dashboards for **data-driven content strategy insights**
+- Analyzed Netflix content data to identify genre, release, and content distribution trends.
+- Identified high-performing content categories through exploratory data analysis.
+- Developed interactive dashboards to communicate content insights and trends.
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Technical Skills
 
-### 💻 Programming
-
+### 💻 Programming Languages
 Python | SQL | Java | C
 
-### 📊 Data Analytics
-
-* Data Analysis & EDA
-* KPI Development
-* Statistical Analysis
-* Hypothesis Testing
-* A/B Testing
+### 📊 Data Analysis & Statistics
+Pandas | NumPy | SciPy | EDA | Probability | Hypothesis Testing | A/B Testing | Statistical Analysis
 
 ### 🧠 Machine Learning
+Scikit-learn | PyTorch | XGBoost | Random Forest | SVM | KNN | Regression | Classification | Clustering | Feature Engineering | Feature Selection
 
-* Regression | Classification | Clustering
-* Model Evaluation
+### 📈 Model Evaluation
+ROC-AUC | Precision | Recall | F1-Score | RMSE | MAE | Cross-Validation | Hyperparameter Tuning
 
-### 🗄️ SQL Expertise
+### 🧬 Deep Learning
+ANN | CNN | RNN | LSTM | TensorFlow | Keras
 
-Joins | CTEs | Window Functions | Indexing | Query Optimization
+### 📝 NLP & Computer Vision
+NLP | TF-IDF | Word2Vec | Transformers | OCR | Text Processing | NLLB Translation
 
-### 📈 Tools
+### 🤖 Generative AI & LLM
+LLMs | RAG | LangChain | Prompt Engineering | Fine-tuning | Embeddings | Semantic Search | Gemini | Gemma
 
-Power BI | Tableau | Excel | Jupyter Notebook
+### 🗄️ Vector Databases & Databases
+FAISS | ChromaDB | Pinecone | PostgreSQL | MySQL
+
+### ⚙️ MLOps & Deployment
+MLflow | FastAPI | REST APIs | Docker | CI/CD | Model Monitoring | Git
+
+### 📊 Data Visualization
+Power BI | Tableau | Matplotlib | Seaborn | Excel | Plotly | Streamlit
 
 ---
 
 ## 🎓 Education
 
-🎓 **B.Tech in Computer Science**
-Sinhgad College of Engineering, Solapur
-📊 CGPA: **9.1**
+🎓 **B.Tech in Computer Science and Engineering**  
+N B Navale Sinhgad College of Engineering, Solapur  
+📊 CGPA: **9.1/10**  
+📅 Graduation: 2025
 
 ---
 
 ## 📌 What I Bring
 
-✔ Data-driven decision making
-✔ Strong analytical thinking
-✔ Real-world project experience
-✔ Business-focused insights
+✔ End-to-end Machine Learning development  
+✔ Statistical analysis and predictive modeling  
+✔ Generative AI and RAG application development  
+✔ NLP and multilingual document processing  
+✔ Model deployment and production integration  
+✔ Data-driven problem-solving and analytical thinking  
 
 ---
 
 ## 📈 GitHub Stats
 
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Nitishkumarkhavekar&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nitishkumarkhavekar&show_icons=true&theme=tokyonight)
 
 ---
 
 ## 🤝 Let's Connect
 
-If you're a recruiter or hiring manager, I'm open to opportunities in:
-**Data Analyst | Business Analyst | Data Science Roles**
+I'm interested in opportunities related to:
 
-📩 Feel free to reach out!
+**AI/ML Engineer | Data Scientist | Generative AI Engineer | Machine Learning Engineer**
+
+📩 Feel free to connect with me!
